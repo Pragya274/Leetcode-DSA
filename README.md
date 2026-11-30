@@ -49,6 +49,7 @@ Solutions in Java/Kotlin
 | [0877-stone-game](https://github.com/Pragya274/Leetcode-DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Pragya274/Leetcode-DSA/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/Pragya274/Leetcode-DSA/tree/master/1260-shift-2d-grid) |
+| [1357-apply-discount-every-n-orders](https://github.com/Pragya274/Leetcode-DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Pragya274/Leetcode-DSA/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/Pragya274/Leetcode-DSA/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pragya274/Leetcode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -237,6 +238,7 @@ Solutions in Java/Kotlin
 | ------- |
 | [0001-two-sum](https://github.com/Pragya274/Leetcode-DSA/tree/master/0001-two-sum) |
 | [1096-brace-expansion-ii](https://github.com/Pragya274/Leetcode-DSA/tree/master/1096-brace-expansion-ii) |
+| [1357-apply-discount-every-n-orders](https://github.com/Pragya274/Leetcode-DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/Pragya274/Leetcode-DSA/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Pragya274/Leetcode-DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Pragya274/Leetcode-DSA/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -438,4 +440,8 @@ Solutions in Java/Kotlin
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Pragya274/Leetcode-DSA/tree/master/3934-smallest-unique-subarray) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Pragya274/Leetcode-DSA/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
