@@ -371,6 +371,7 @@ Solutions in Java/Kotlin
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Pragya274/Leetcode-DSA/tree/master/0278-first-bad-version) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Pragya274/Leetcode-DSA/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Pragya274/Leetcode-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Pragya274/Leetcode-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -466,4 +467,8 @@ Solutions in Java/Kotlin
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Pragya274/Leetcode-DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Pragya274/Leetcode-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
